@@ -1,0 +1,4 @@
+condition,auc_on_hmp,n_train,n_test,shared_stool,shared_oral
+stool,0.43994708994709,140,87,550,550
+oralcavity,0.5375661375661376,140,87,550,550
+stool+oralcavity,0.4968253968253968,140,87,550,550
