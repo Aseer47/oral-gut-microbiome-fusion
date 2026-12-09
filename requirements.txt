@@ -1,0 +1,10 @@
+# Versions below were used to produce all results in the Bio-protocol revision.
+# Tested on Python 3.13.18, Ubuntu 24.04. Newer or older minor versions are
+# expected to work, but random forest results can differ slightly between versions.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+shap==0.54.1
+matplotlib==3.11.2
+scipy==1.18.1
+xgboost==3.4.1   # optional, only for the extra classifier comparison
