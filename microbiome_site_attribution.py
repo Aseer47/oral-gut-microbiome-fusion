@@ -6,9 +6,8 @@ of paired multi-site microbiome data.
 
 This implements the site-contribution framework described in:
 
-    Ruthbah, C.A., Sadi, T.H., Jahan, N.E.S., & Adib, A.N.M.T. (2026).
-    Interpretable Machine Learning Reveals Complementary Age-Related
-    Signatures in the Oral and Gut Microbiome. bioRxiv.
+    Ruthbah CA, Sadi TH, Jahan NES, Adib ANMT (2026). What SHAP Site Attribution Tells
+    About Multisite Microbiome Data: Reliance Versus Complementarity. bioRxiv.
     https://doi.org/10.64898/2026.09.09.750358
 
 The core idea: when a machine learning model is trained on features from
