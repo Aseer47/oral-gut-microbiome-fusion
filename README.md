@@ -75,4 +75,4 @@ See [`README_tool.md`](README_tool.md) for full documentation.
 
 ## Citation
 
-Ruthbah CA, Sadi TH, Jahan NES, Adib ANMT (2026). Interpretable Machine Learning Reveals Complementary Age-Related Signatures in the Oral and Gut Microbiome. bioRxiv. https://doi.org/10.64898/2026.09.09.750358
+Ruthbah CA, Sadi TH, Jahan NES, Adib ANMT (2026). What SHAP Site Attribution Tells About Multisite Microbiome Data: Reliance Versus Complementarity. bioRxiv. https://doi.org/10.64898/2026.09.09.750358
